@@ -124,7 +124,7 @@ export default function NotFoundPage() {
           <div>
             <p className="nf-url">
               <i aria-hidden="true" />
-              <s data-path="">nishant.dev{decodedPath}</s>
+              <s data-path="">nishant-sharma-portfolio-henna.vercel.app{decodedPath}</s>
             </p>
             <h1 className="nf-t">That page isn&apos;t here anymore.</h1>
             <p className="nf-p">

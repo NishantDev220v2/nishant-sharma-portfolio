@@ -39,6 +39,7 @@ export const SITE_INFO = {
   location: 'Mohali, India',
   timezone: 'IST · UTC+5:30',
   linkedin: 'https://www.linkedin.com/in/nishantsharma8',
+  portfolioUrl: 'https://nishant-sharma-portfolio-henna.vercel.app/',
   experience: EXPERIENCE.totalYearsPlus,
   experienceFull: EXPERIENCE.totalDuration,
   fullTimeExperience: EXPERIENCE.fullTimeDuration,
