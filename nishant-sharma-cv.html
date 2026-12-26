@@ -1,0 +1,522 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Nishant Sharma — Full Stack Developer Resume</title>
+  <style>
+    @page {
+      size: A4;
+      margin: 9.5mm 11.5mm 9.5mm 11.5mm;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
+      color: #141416;
+      background: #ffffff;
+      font-size: 8.35pt;
+      line-height: 1.32;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+
+    a {
+      color: #0b4f8a;
+      text-decoration: none;
+    }
+
+    /* Header */
+    .header {
+      border-bottom: 2px solid #141416;
+      padding-bottom: 7px;
+      margin-bottom: 9px;
+    }
+
+    .name {
+      font-size: 19pt;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      color: #0a0a0b;
+      line-height: 1.08;
+    }
+
+    .subtitle {
+      font-size: 9pt;
+      font-weight: 600;
+      color: #c2410c;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      margin-top: 2px;
+    }
+
+    .contact {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 4px 12px;
+      font-size: 8.2pt;
+      color: #3a3a40;
+      margin-top: 5px;
+    }
+
+    .contact span::before {
+      content: "•";
+      margin-right: 12px;
+      color: #a1a1aa;
+    }
+
+    .contact span:first-child::before {
+      display: none;
+    }
+
+    /* Sections */
+    .section {
+      margin-bottom: 8.5px;
+    }
+
+    .section-title {
+      font-size: 8.8pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.07em;
+      color: #0a0a0b;
+      border-bottom: 1px solid #d4d4d8;
+      padding-bottom: 2px;
+      margin-bottom: 5px;
+    }
+
+    .summary {
+      font-size: 8.2pt;
+      color: #27272a;
+      text-align: justify;
+      line-height: 1.33;
+    }
+
+    /* Skills grid */
+    .skills-table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+
+    .skills-table td {
+      padding: 1.6px 0;
+      vertical-align: top;
+      font-size: 8pt;
+      line-height: 1.29;
+    }
+
+    .skills-table td.skill-label {
+      width: 136px;
+      font-weight: 700;
+      color: #141416;
+      padding-right: 8px;
+      white-space: nowrap;
+    }
+
+    .skills-table td.skill-val {
+      color: #27272a;
+    }
+
+    /* Experience */
+    .job {
+      margin-bottom: 7px;
+    }
+
+    .job-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 10px;
+    }
+
+    .job-company {
+      font-size: 9.2pt;
+      font-weight: 700;
+      color: #0a0a0b;
+    }
+
+    .job-date {
+      font-size: 8.1pt;
+      font-weight: 600;
+      color: #3f3f46;
+      white-space: nowrap;
+    }
+
+    .job-role {
+      font-size: 8.4pt;
+      font-style: italic;
+      font-weight: 600;
+      color: #c2410c;
+      margin-bottom: 2px;
+    }
+
+    .job-stack {
+      font-size: 7.55pt;
+      color: #3f3f46;
+      background: #f4f4f5;
+      border-left: 2.5px solid #c2410c;
+      padding: 2.5px 6px;
+      margin: 2px 0 4px;
+      line-height: 1.28;
+    }
+
+    ul.bullets {
+      margin-left: 14px;
+    }
+
+    ul.bullets li {
+      font-size: 8.05pt;
+      color: #27272a;
+      margin-bottom: 1.9px;
+      line-height: 1.3;
+    }
+
+    ul.bullets li strong {
+      color: #0a0a0b;
+    }
+
+    .sub-heading {
+      font-size: 7.9pt;
+      font-weight: 700;
+      color: #0a0a0b;
+      margin: 5px 0 3px;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+
+    /* Projects */
+    .project {
+      margin-bottom: 7px;
+      break-inside: avoid;
+    }
+
+    .project-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 10px;
+    }
+
+    .project-title {
+      font-size: 8.9pt;
+      font-weight: 700;
+      color: #0a0a0b;
+    }
+
+    .project-link {
+      font-size: 8pt;
+      font-weight: 500;
+    }
+
+    .project-desc {
+      font-size: 8.2pt;
+      color: #27272a;
+      margin-top: 1.5px;
+      line-height: 1.32;
+    }
+
+    /* Achievements bar */
+    .metrics {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 7px;
+      margin: 4px 0 2px;
+      break-inside: avoid;
+    }
+
+    .metric-box {
+      border: 1px solid #e4e4e7;
+      border-top: 2px solid #c2410c;
+      padding: 5px 7px;
+      background: #fafafa;
+    }
+
+    .metric-val {
+      font-size: 11.5pt;
+      font-weight: 800;
+      color: #0a0a0b;
+      line-height: 1.1;
+    }
+
+    .metric-lbl {
+      font-size: 7.1pt;
+      color: #52525b;
+      margin-top: 2px;
+      line-height: 1.2;
+    }
+
+    /* Two-column footer section for Education + Certs */
+    .two-col {
+      display: grid;
+      grid-template-columns: 1.15fr 1fr;
+      gap: 18px;
+      break-inside: avoid;
+    }
+
+    .edu-school {
+      font-size: 9.2pt;
+      font-weight: 700;
+      color: #0a0a0b;
+    }
+
+    .edu-meta {
+      font-size: 8.3pt;
+      color: #52525b;
+      margin-bottom: 2px;
+    }
+
+    .page-break {
+      page-break-before: always;
+      break-before: page;
+    }
+
+    .page2-section {
+      margin-bottom: 10px;
+    }
+    .page2-section .bullets li {
+      font-size: 8.15pt;
+      margin-bottom: 2.3px;
+      line-height: 1.32;
+    }
+    .page2-section .project-desc {
+      font-size: 8.1pt;
+      line-height: 1.31;
+    }
+    .page2-section .project {
+      margin-bottom: 6px;
+    }
+    .page2-section .job {
+      margin-bottom: 8px;
+    }
+    .page2-section .section-title {
+      margin-bottom: 5px;
+      padding-bottom: 2px;
+    }
+
+    .note-badge {
+      display: inline-block;
+      font-size: 7.8pt;
+      font-weight: 600;
+      color: #3f3f46;
+      background: #f4f4f5;
+      border-radius: 3px;
+      padding: 1px 6px;
+      margin-left: 6px;
+      vertical-align: middle;
+    }
+  </style>
+</head>
+<body>
+  <!-- PAGE 1 -->
+  <header class="header">
+    <h1 class="name">Nishant Sharma</h1>
+    <div class="subtitle">Full Stack Developer &nbsp;·&nbsp; MERN, Next.js &amp; Java / Spring Boot</div>
+    <div class="contact">
+      <span><a href="mailto:nishantdeveloper983@gmail.com">nishantdeveloper983@gmail.com</a></span>
+      <span>+91 88943 15752</span>
+      <span>Mohali, India</span>
+      <span><a href="https://www.linkedin.com/in/nishantsharma8">linkedin.com/in/nishantsharma8</a></span>
+    </div>
+  </header>
+
+  <section class="section">
+    <h2 class="section-title">Professional Summary</h2>
+    <p class="summary">
+      Results-driven <strong>Full Stack Developer</strong> with <strong>3 yrs 9 mos total experience</strong>
+      (<strong>3 yrs 3 mos full-time</strong> + 6-month internship, as of Dec 2026) building scalable web applications,
+      enterprise microservices, and AI-enabled products across product, gaming, visa processing, construction project
+      management, and event management domains. Experienced in both <strong>Java / Spring Boot / Microservices</strong>
+      (Kafka, Spring Security, REST/SOAP APIs, OAuth, AWS, Azure, MySQL, Angular, JUnit/Mockito, SonarQube, Swagger,
+      Postman, Gradle/Maven, Jenkins, TeamCity) and the <strong>MERN, Next.js &amp; Vue.js stack</strong> (MongoDB, Express.js,
+      React.js, Node.js, TypeScript). Delivered 8+ end-to-end projects, implemented in-app AI-powered personas for
+      prompt-driven automation, and leveraged AI engineering tools (Cursor AI, GitHub Copilot, Gemini, ChatGPT,
+      SonarCloud AI) to accelerate delivery cycles by up to 400% while maintaining enterprise code quality.
+    </p>
+  </section>
+
+  <section class="section">
+    <h2 class="section-title">Technical Skills</h2>
+    <table class="skills-table">
+      <tr>
+        <td class="skill-label">Frontend</td>
+        <td class="skill-val">React.js, Next.js, Vue.js, Angular, JavaScript (ES6+), TypeScript, HTML, Tailwind CSS, SCSS, Material UI, Styled Components, Responsive Design</td>
+      </tr>
+      <tr>
+        <td class="skill-label">Backend &amp; Microservices</td>
+        <td class="skill-val">Java, Spring Boot, Spring MVC, Spring Security, Microservices, OOPs, Kafka, Node.js, Express.js, REST API, SOAP, GraphQL, Middleware, OAuth, JWT Authentication, RBAC</td>
+      </tr>
+      <tr>
+        <td class="skill-label">Databases &amp; Data</td>
+        <td class="skill-val">MongoDB (Schema Design, Indexing, Aggregation Pipelines, Query Optimization), MySQL, Redis, JSON, XML</td>
+      </tr>
+      <tr>
+        <td class="skill-label">Cloud, Build &amp; DevOps</td>
+        <td class="skill-val">AWS, Azure, CI/CD, Jenkins, TeamCity, Gradle, Maven, Git, GitHub / GitLab, JIRA</td>
+      </tr>
+      <tr>
+        <td class="skill-label">Testing &amp; Code Quality</td>
+        <td class="skill-val">JUnit, Mockito, SonarQube, SonarCloud AI, Swagger, Postman</td>
+      </tr>
+      <tr>
+        <td class="skill-label">Tools &amp; AI Productivity</td>
+        <td class="skill-val">IntelliJ IDE, VS Code, Eclipse, Cursor AI, GitHub Copilot, Gemini, ChatGPT, Draw.io, MS Office (Excel, PowerPoint)</td>
+      </tr>
+      <tr>
+        <td class="skill-label">Web &amp; Soft Skills</td>
+        <td class="skill-val">WCAG 2.1 Accessibility, SEO (SSR/SSG/ISR), Core Web Vitals, Recharts, D3.js &nbsp;|&nbsp; Teamwork, Communication, Problem-Solving, Creativity, Adaptability, Flexibility, Work Ethic</td>
+      </tr>
+    </table>
+  </section>
+
+  <section class="section">
+    <h2 class="section-title">Work Experience <span class="note-badge">3 yrs 9 mos total · 3 yrs 3 mos full-time</span></h2>
+
+    <div class="job">
+      <div class="job-head">
+        <div class="job-company">Duple IT Solutions Pvt. Ltd. — Mohali, IN</div>
+        <div class="job-date">Jun 2025 – Present (1 yr 6 mos)</div>
+      </div>
+      <div class="job-role">Full Stack Developer</div>
+      <div class="job-stack">
+        <strong>Primary Stack:</strong> Java, Spring Boot, Spring MVC, Spring Security, Microservices, Kafka, REST/SOAP APIs, OAuth, JWT, RBAC, AWS, Azure, MySQL, Vue.js, Angular, Gradle, Maven, JUnit/Mockito, SonarQube, Swagger, Postman, Jenkins, TeamCity &nbsp;|&nbsp; <strong>MERN &amp; Next.js:</strong> MongoDB, Express.js, React.js, Next.js, Node.js, TypeScript, Tailwind CSS
+      </div>
+      <ul class="bullets">
+        <li>Designed, built, and maintained scalable enterprise services and web applications using <strong>Java, Spring Boot, Spring MVC, Microservices, OOPs, Kafka, REST/SOAP APIs</strong> alongside the <strong>MERN stack (MongoDB, Express.js, React.js, Node.js)</strong>, <strong>Vue.js</strong>, and <strong>Angular</strong>.</li>
+        <li>Implemented secure authentication and authorization flows using <strong>Spring Security, OAuth, JWT, RBAC</strong>, middleware, and protected routes across backend microservices and client-facing applications.</li>
+        <li>Built and integrated relational and document data layers across <strong>MySQL</strong> and <strong>MongoDB</strong> (schema design, indexing, aggregation pipelines, and query optimization), handling <strong>JSON/XML</strong> payloads to reduce API response times.</li>
+        <li>Automated builds, code quality checks, and cloud deployments across <strong>AWS</strong> and <strong>Azure</strong> using <strong>Gradle, Maven, Jenkins, TeamCity, Git</strong>, and <strong>CI/CD</strong> pipelines with performance monitoring and analytics tracking.</li>
+        <li>Maintained high reliability and API documentation using <strong>JUnit/Mockito</strong> unit tests, <strong>SonarQube</strong> &amp; <strong>SonarCloud AI</strong> static analysis, <strong>Swagger</strong> specs, and <strong>Postman</strong> collections in IntelliJ IDE, VS Code, and Eclipse.</li>
+        <li>Built responsive <strong>CMS platforms</strong> improving usability and customer satisfaction by <strong>30%</strong>, tailored for flexible client content curation.</li>
+        <li>Implemented <strong>AI-powered personas</strong> inside applications, enabling users to execute project tasks through prompt-driven automation and significantly reducing manual effort.</li>
+        <li>Developed a <strong>shipment management system</strong> enabling <strong>5K+ active users</strong> to track deliveries in real time, reducing support queries by <strong>25%</strong>.</li>
+        <li>Created reusable <strong>React hooks</strong> and modular UI/backend components, cutting API integration time by <strong>40%</strong> and boosting dashboard team efficiency by <strong>25%</strong>.</li>
+        <li>Optimized SEO and <strong>Core Web Vitals</strong> using <strong>Next.js SSR, SSG, and ISR</strong>, dynamic routing, structured metadata, XML sitemaps, robots.txt, code-splitting, lazy loading, and image optimization while adhering to <strong>WCAG 2.1</strong> standards.</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- PAGE 2 -->
+  <div class="page-break"></div>
+
+  <section class="section page2-section">
+    <h2 class="section-title">Work Experience (Continued)</h2>
+
+    <div class="job">
+      <div class="job-head">
+        <div class="job-company">Farenexus Solutions Pvt. Ltd. — Mohali, IN</div>
+        <div class="job-date">Aug 2023 – May 2025 (1 yr 9 mos)</div>
+      </div>
+      <div class="job-role">Frontend Developer</div>
+      <ul class="bullets">
+        <li>Optimized platform performance with <strong>Next.js SSR/ISR</strong>, reducing load time by <strong>35%</strong> and boosting SEO rankings.</li>
+        <li>Built interactive analytics dashboards used by <strong>1K+ clients</strong>, accelerating data-driven operational decision-making.</li>
+        <li>Integrated third-party APIs (<strong>Google Maps, Distance Matrix, Reslynx</strong>), increasing feature adoption by <strong>20%</strong>.</li>
+        <li>Reduced development time by <strong>25%</strong> by building reusable component libraries and shared frontend patterns.</li>
+        <li>Achieved <strong>99% defect-free production releases</strong> through disciplined code reviews and Agile practices.</li>
+      </ul>
+    </div>
+
+    <div class="job">
+      <div class="job-head">
+        <div class="job-company">Netweb Tech — Amritsar, IN</div>
+        <div class="job-date">Nov 2022 – May 2023 (6 mos)</div>
+      </div>
+      <div class="job-role">Frontend Intern</div>
+      <ul class="bullets">
+        <li>Delivered <strong>10+ production-ready React modules</strong> reused across client web applications.</li>
+        <li>Enhanced UI/UX consistency across screens, improving user satisfaction scores by <strong>15%</strong>.</li>
+        <li>Built efficient rendering workflows reducing API data rendering time by <strong>20%</strong>.</li>
+        <li>Supported sprint milestones with <strong>100% on-time feature delivery</strong>.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section page2-section">
+    <h2 class="section-title">Selected Projects</h2>
+
+    <div class="project">
+      <div class="project-head">
+        <div class="project-title">My Life My Story — Digital Legacy &amp; Obituary Platform</div>
+        <div class="project-link"><a href="https://mylifemystoryobituaryservices.com/">mylifemystoryobituaryservices.com</a></div>
+      </div>
+      <p class="project-desc">
+        Developed a digital legacy platform featuring a secure vault for wills and personal documents accessible by designated successors after death, <strong>RBAC security</strong>, a customizable <strong>Canva-like template editor</strong>, and interactive <strong>3D memorial booklets</strong>.
+      </p>
+    </div>
+
+    <div class="project">
+      <div class="project-head">
+        <div class="project-title">JPEW Exports — Product Showcase &amp; Admin Management Platform</div>
+        <div class="project-link"><a href="https://jpewexports.vercel.app/">jpewexports.vercel.app</a></div>
+      </div>
+      <p class="project-desc">
+        Built a product showcase website with an <strong>admin dashboard for product/content management (CRUD)</strong>, an inquiry-based lead capture system without user login, and a responsive UI ensuring cross-device accessibility.
+      </p>
+    </div>
+
+    <div class="project">
+      <div class="project-head">
+        <div class="project-title">EverBond — Events-First Dating &amp; Social Discovery App</div>
+        <div class="project-link"><a href="https://everbond.live/">everbond.live</a></div>
+      </div>
+      <p class="project-desc">
+        Built a mobile-first <strong>Next.js</strong> dating and social discovery platform centered on real-world plans — enabling users to discover local events, mark interest, meet fellow attendees, and build meaningful connections with dedicated Support and app launch flows.
+      </p>
+    </div>
+
+    <div class="project">
+      <div class="project-head">
+        <div class="project-title">GuardianFlow — Zero-Trust School Safety &amp; Dismissal Platform</div>
+        <div class="project-link"><a href="https://guardianflow.up.railway.app/">guardianflow.up.railway.app</a></div>
+      </div>
+      <p class="project-desc">
+        Built a K–12 school safety and dismissal platform in <strong>Next.js</strong> (deployed on Railway) featuring real-time zone tracking, custody-aware handoffs, a <strong>4-stage secure pickup workflow</strong> with audit logs, biometric auth, trusted device registry, tamper alerts, and <strong>8 admin workspace modules</strong>.
+      </p>
+    </div>
+  </section>
+
+  <section class="section page2-section">
+    <h2 class="section-title">Engineering &amp; Delivery Highlights</h2>
+    <ul class="bullets">
+      <li><strong>End-to-End Architecture:</strong> Experienced bridging UI/UX wireframes, reusable React/Next.js/Vue.js/Angular frontends, Node.js/Express &amp; Java/Spring Boot APIs, and MongoDB/MySQL databases into cohesive, maintainable systems.</li>
+      <li><strong>Security &amp; Compliance:</strong> Implemented OAuth, JWT, Spring Security, RBAC, middleware validation, protected routes, and WCAG 2.1 accessibility standards across enterprise software.</li>
+      <li><strong>AI-Assisted Velocity:</strong> Pioneered structured workflows with Cursor AI, GitHub Copilot, Gemini, ChatGPT, and SonarCloud AI — accelerating sprint delivery by up to 400% while preserving code quality and reviewability.</li>
+      <li><strong>API Lifecycle &amp; Collaboration:</strong> Designed clear REST/SOAP API specifications with Swagger, validated endpoints via Postman, tracked delivery in JIRA, diagrammed flows in Draw.io, and collaborated seamlessly with cross-functional product, design, and QA teams.</li>
+    </ul>
+  </section>
+
+  <section class="section page2-section">
+    <div class="two-col">
+      <div>
+        <h2 class="section-title">Education</h2>
+        <div class="edu-school">Gautam Group of Colleges, Hamirpur, HP</div>
+        <div class="edu-meta">Bachelor of Computer Applications (BCA) &nbsp;·&nbsp; Aug 2018 – Jul 2021</div>
+        <p style="font-size: 8.5pt; color: #27272a;">
+          Software Development &amp; Web Technology<br />
+          <strong>Relevant Coursework:</strong> Web Development, JavaScript, C++, DBMS
+        </p>
+      </div>
+
+      <div>
+        <h2 class="section-title">Certifications</h2>
+        <ul class="bullets">
+          <li><strong>The Web Development Bootcamp</strong> (2021)</li>
+          <li><strong>Front-End Web Development Ultimate Guide</strong> (2022)</li>
+          <li><strong>Edureka Full Stack Web Development Program</strong> (2022)</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="section page2-section" style="margin-top: 14px;">
+    <h2 class="section-title">Declaration &amp; Availability</h2>
+    <p style="font-size: 8.5pt; color: #3f3f46;">
+      Currently serving as Full Stack Developer at Duple IT Solutions Pvt. Ltd. (Mohali, IN). Experience totals are calculated accurately through December 2026 (3 yrs 3 mos full-time + 6 mos internship = 3 yrs 9 mos total). Open to Full Stack (MERN / Next.js / Java &amp; Spring Boot) opportunities worldwide.
+    </p>
+  </section>
+</body>
+</html>
